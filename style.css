@@ -1,0 +1,114 @@
+*{
+    margin: 0;
+    padding: 0;
+}
+.img-prs{
+    width: 100%;
+    height: 100px;
+   border: 2px solid rgb(247, 246, 246);
+    display: inline;
+    
+}
+i {
+  font-size: 30px;
+  color: #E1306C; /* Instagram pink */
+}
+
+.image1{
+    margin-top: 5px;
+    margin-left: 20px;
+    float: left;
+    
+}
+.heading{
+    margin-left: 55px;
+}
+.video{
+     margin-left: 50%;
+    margin-top: -344px;
+    height: 262px;
+
+}
+.other{
+    margin-left: 50px;
+}
+.oil{
+    margin-left: 60%;
+     margin-top: -344px;
+    height: 300px;
+}
+.ltxt{
+   text-align: center;
+}
+.big-para{
+    width: 500px;
+    height: 170px;
+    background-color: white;
+    margin-left: 50px;
+}
+.nxt-para{
+    width: 500px;
+    height: 170px;
+     background-color: white;
+    margin-left: 50px;
+}
+.footbar{
+    height: 200px;
+    background-color: rgb(9, 83, 9);
+    width: 100%;
+    height: 300px;
+    
+}
+.footer1{
+    margin-left: 50px;
+    width: 500px;
+    float: left;
+}
+.foot-icon1{
+     margin-top:158px;
+     margin-left:50px;
+    float: left;
+    
+}
+.foot-icon2{
+     margin-top:158px;
+     margin-left:50px;
+    float: left;
+}
+.foot-icon3{
+     margin-top:158px;
+     margin-left:50px;
+    float: left;
+}
+.copy{
+    margin-top:158px;
+    margin-left: -193px;
+    float: left; 
+    color: aliceblue;
+}
+.br{
+    color: aliceblue;
+}
+li{
+    float: left;
+    padding: 15px;
+}
+ul{
+    list-style-type: none;
+    margin-left: 336px;
+}
+.abc{
+    background-color: green;
+    height: 114px;
+    width: 80%;
+    margin-left: 10%;
+    position: absolute;
+    margin-top: -75px;
+    border-radius: 25px;
+    margin-top: -138px;
+}
+.floor{
+    padding: 30px;
+    display: flex;
+    padding-left: 180px;
+}
